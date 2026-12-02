@@ -45,7 +45,7 @@ class AppTextButton extends StatelessWidget {
           ),
         ),
         fixedSize: WidgetStateProperty.all(
-          Size(buttonWidth?.w ?? double.maxFinite, buttonHeight?.h ?? 50.h),
+          Size(buttonWidth?.w ?? double.maxFinite, buttonHeight?.h ?? 55.h),
         ),
       ),
       onPressed: onPressed,
