@@ -3,6 +3,7 @@ class ApiConstants {
       'http://10.0.2.2/laravel_course/public/api/v1/';
 
   static const String login = 'login';
+  static const String signup = 'register';
 }
 
 class ApiErrors {
