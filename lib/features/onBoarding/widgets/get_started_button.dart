@@ -21,7 +21,7 @@ class GetStartedButton extends StatelessWidget {
           RoundedRectangleBorder(borderRadius: BorderRadius.circular(16)),
         ),
       ),
-      child: Text("Get Started", style: TextStyles.font16WightMedium),
+      child: Text("Get Started", style: TextStyles.font16WightSemiBold),
     );
   }
 }
