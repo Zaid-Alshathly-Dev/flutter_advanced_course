@@ -4,11 +4,6 @@ on:
   push:
     branches:
       - development
-  workflow_dispatch:
-
-concurrency:
-  group: ${{ github.workflow }}-${{ github.ref }}
-  cancel-in-progress: true
 
 jobs:
   distribute_to_firebase:
@@ -28,7 +23,6 @@ jobs:
         uses: subosito/flutter-action@v2
         with:
           channel: 'stable'
-          cache: true
 
       - name: Setup Ruby
         uses: ruby/setup-ruby@v1
