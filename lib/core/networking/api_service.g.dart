@@ -13,7 +13,7 @@ part of 'api_service.dart';
 
 class _ApiService implements ApiService {
   _ApiService(this._dio, {this.baseUrl, this.errorLogger}) {
-    baseUrl ??= 'http://10.0.2.2/laravel_course/public/api/v1/';
+    baseUrl ??= 'http://10.0.2.2:8000/api/v1/';
   }
 
   final Dio _dio;
