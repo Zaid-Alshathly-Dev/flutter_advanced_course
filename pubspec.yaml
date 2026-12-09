@@ -51,6 +51,7 @@ dependencies:
   flutter_svg: ^2.0.9
   flutter_screenutil: ^5.9.0
   firebase_core: ^5.2.0
+  cached_network_image: ^4.1.1
   
 
 
