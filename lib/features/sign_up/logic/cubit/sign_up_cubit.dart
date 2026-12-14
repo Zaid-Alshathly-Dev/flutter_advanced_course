@@ -30,9 +30,9 @@ class SignupCubit extends Cubit<SignupState> {
       success: (signupResponse) {
         emit(SignupState.signupSuccess(signupResponse));
       },
-      failure: (errorHandler) {
+      failure: (apiErrorModel) {
         emit(SignupState.signupError(
-            error: errorHandler.apiErrorModel.message ?? ''));
+            apiErrorModel));
       },
     );
   }
