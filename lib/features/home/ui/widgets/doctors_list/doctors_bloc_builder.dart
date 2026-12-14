@@ -17,7 +17,7 @@ class DoctorsBlocBuilder extends StatelessWidget {
           doctorsSuccess: (doctorsList) {
             return setupSuccess(doctorsList);
           },
-          doctorsError: (errorHandler) {
+          doctorsError: () {
             return setupError();
           },
           orElse: () {
